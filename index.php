@@ -3,8 +3,11 @@
  * @package wp_mail return-path
  */
 /*/*
-Plugin Name: wp_mail return-path
-Version: 1.1.1
+Plugin Name: wp_mail return-path — Afterware
+Requires PHP: 8.3.28
+Requires at least: 6.8.3
+Update URI: https://updates.afterware.io/wp-mail-returnpath
+Version: 1.1.1.1
 Plugin URI: 
 Description: Simple plugin that sets the PHPMailer->Sender variable so that the return-path is correctly set when using wp_mail.
 Author: Barnaby Puttick
@@ -37,7 +40,7 @@ if ( !class_exists( 'wp_mail_returnpath_phpmailer' ) ) {
 
 		public function setReturnPath( $phpmailer ) {
 			// Set the Sender (return-path) if it is not already set
-			if(filter_var($phpmailer->Sender, FILTER_VALIDATE_EMAIL) !== true) {
+			if ( false === filter_var( $phpmailer->Sender, FILTER_VALIDATE_EMAIL ) ) {
 				$phpmailer->Sender=$phpmailer->From;
 			}
 		}

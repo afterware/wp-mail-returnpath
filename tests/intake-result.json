@@ -1,0 +1,18 @@
+{
+  "slug": "wp-mail-returnpath",
+  "version": "1.1.1",
+  "package_sha256": "67a1fffc0edd6db8c2fe5f8338b28d38e89da10365528a90549b157bd3e97caf",
+  "tree_sha256": "155708a8ef25a5ea9320e65f0ae6c92bb716ced0eda776434ec95781db6f9f02",
+  "changes": {
+    "upstream_sha256": "67a1fffc0edd6db8c2fe5f8338b28d38e89da10365528a90549b157bd3e97caf",
+    "replace": [
+      "index.php"
+    ]
+  },
+  "verified_files": 2,
+  "fixture_sha256": "f7567e2a48ebc1b92fe44babc0bde4fd99d1a48005e3132699e56859de68cc06",
+  "passed": true,
+  "wordpress": "7.1.5",
+  "php": "8.6.0",
+  "image": "wordpress@sha256:462758be945c1b380dccc4bb659decd8db7af45d0b7b124490839e658ffc28a4"
+}

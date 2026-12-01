@@ -1,9 +1,10 @@
 === Plugin Name ===
+Requires PHP: 8.3.28
 Contributors: barnz99
 Tags: wp-mail, return-path, sender, phpmailer, outlook, email, headers, via, the actual sender of
-Requires at least: 3.0.1
-Tested up to: 6.3
-Stable tag: 6.3
+Requires at least: 6.8.3
+Tested up to: 7.1.5
+Stable tag: 1.1.1.1
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
@@ -25,6 +26,9 @@ This usually occurs on shared hosting servers when local user / domain is used a
 2. Log into Wordpress admin and activate the 'Latest Tweets' plugin through the 'Plugins' menu
 
 == Changelog ==
+
+= 1.1.1.1 =
+* Correct validation of an existing PHPMailer envelope sender.
 
 = 1.1.1 =
 * Tested with 6.3
